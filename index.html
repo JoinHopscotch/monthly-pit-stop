@@ -735,7 +735,7 @@
 
     <div class="submit-row">
       <button type="submit" class="submit">Download my check-in (PDF)</button>
-      <span class="hint" id="submitHint">Fills in the pit stop form and downloads it straight to your device.</span>
+      <span class="hint" id="submitHint">Fill in the form and hit download, it'll save as a PDF. An email to your manager opens automatically, just attach the PDF and send it.</span>
     </div>
   </form>
 
@@ -787,8 +787,8 @@ function applyBrand(){
   wrap.classList.toggle('na-disabled', brand.skipValues);
 
   document.getElementById('submitHint').textContent = brand.managerEmail
-    ? `Fills in the pit stop form, downloads it, then opens an email to your manager to attach it.`
-    : `Fills in the pit stop form and downloads it straight to your device.`;
+    ? `Fill in the form and hit download, it'll save as a PDF. An email to your manager opens automatically, just attach the PDF and send it.`
+    : `Fill in the form and hit download, it'll save as a PDF straight to your device.`;
 
   renumberQuestions();
   updateProgress();
